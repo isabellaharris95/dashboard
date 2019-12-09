@@ -27,7 +27,7 @@ export default class TotalCoins extends AmountWidget {
     return (
       <div>
         <span>Total Lumens</span>
-        <a href="/api/lumens" target="_blank" className="api-link">
+        <a href="/api/v2/lumens/" target="_blank" className="api-link">
           API
         </a>
       </div>
